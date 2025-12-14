@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.wav
+*.srt
+*.mp4
+*.pdf
+*.docx
+scenes/
+audio.json
+scene_ocr.json
+ai_scene_summaries.json

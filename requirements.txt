@@ -1,0 +1,6 @@
+openai-whisper
+pytesseract
+pillow
+python-docx
+scenedetect[opencv]
+yt-dlp

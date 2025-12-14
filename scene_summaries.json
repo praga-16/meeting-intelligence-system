@@ -1,0 +1,212 @@
+[
+  {
+    "scene": 1,
+    "start": 0.0,
+    "end": 7.0,
+    "summary": " Hello. Hello. My name's Mark. What's your name? My name's Micheal. Hi Micheal, how are you?",
+    "key_points": [
+      " Hello",
+      " Hello"
+    ]
+  },
+  {
+    "scene": 2,
+    "start": 7.0,
+    "end": 15.0,
+    "summary": " I'm... I'm... OK. OK. Good. Micheal, how old are you?",
+    "key_points": [
+      " I'm",
+      ""
+    ]
+  },
+  {
+    "scene": 3,
+    "start": 15.0,
+    "end": 25.0,
+    "summary": " I'm nine. Nine? Oh, I've got my name. Nine, show me nine. And show me twelve.",
+    "key_points": [
+      " I'm nine",
+      " Nine? Oh, I've got my name"
+    ]
+  },
+  {
+    "scene": 4,
+    "start": 25.0,
+    "end": 34.0,
+    "summary": " Thank you. And eighteen. Thank you. And what's this?",
+    "key_points": [
+      " Thank you",
+      " And eighteen"
+    ]
+  },
+  {
+    "scene": 5,
+    "start": 34.0,
+    "end": 44.0,
+    "summary": " This is twelve, twenty. And? Sixteen. And? Eleven. Thank you. No, no. What are these?",
+    "key_points": [
+      " This is twelve, twenty",
+      " And? Sixteen"
+    ]
+  },
+  {
+    "scene": 6,
+    "start": 44.0,
+    "end": 50.0,
+    "summary": " These are pens. How many are there? They're... They're five.",
+    "key_points": [
+      " These are pens",
+      " How many are there? They're"
+    ]
+  },
+  {
+    "scene": 7,
+    "start": 50.0,
+    "end": 65.0,
+    "summary": " Give me the pink, then. Pink. Thank you. And the green. And the orange. And the blue. And the black.",
+    "key_points": [
+      " Give me the pink, then",
+      " Pink"
+    ]
+  },
+  {
+    "scene": 8,
+    "start": 65.0,
+    "end": 70.0,
+    "summary": " What's this? It's yellow. Thank you.",
+    "key_points": [
+      " What's this? It's yellow",
+      " Thank you"
+    ]
+  },
+  {
+    "scene": 9,
+    "start": 71.0,
+    "end": 77.0,
+    "summary": " What's this? It's...",
+    "key_points": [
+      " What's this? It's",
+      ""
+    ]
+  },
+  {
+    "scene": 10,
+    "start": 82.0,
+    "end": 92.0,
+    "summary": " Is it a hat? No. Is it trousers? No. What is it? It's...",
+    "key_points": [
+      " Is it a hat? No",
+      " Is it trousers? No"
+    ]
+  },
+  {
+    "scene": 11,
+    "start": 93.0,
+    "end": 108.0,
+    "summary": " Not T-shirt. OK. What color is it? It's white. OK. And what's this? It's sweater. Is it a green sweater?",
+    "key_points": [
+      " Not T-shirt",
+      " OK"
+    ]
+  },
+  {
+    "scene": 12,
+    "start": 108.0,
+    "end": 120.0,
+    "summary": " No, it's black sweater. OK. And what is this? It's body. And this? T-shirt. What color is it?",
+    "key_points": [
+      " No, it's black sweater",
+      " OK"
+    ]
+  },
+  {
+    "scene": 13,
+    "start": 120.0,
+    "end": 133.0,
+    "summary": " It's purple and yellow. And what are these? These are trousers. Thank you. What is this? This is hair.",
+    "key_points": [
+      " It's purple and yellow",
+      " And what are these? These are trousers"
+    ]
+  },
+  {
+    "scene": 14,
+    "start": 133.0,
+    "end": 143.0,
+    "summary": " What color is her hair? Her hair is brown. What color is your hair? My hair is white-brown. What color is my hair?",
+    "key_points": [
+      " What color is her hair? Her hair is brown",
+      " What color is your hair? My hair is white-brown"
+    ]
+  },
+  {
+    "scene": 15,
+    "start": 143.0,
+    "end": 157.0,
+    "summary": " Your hair is black. Thank you. And what are these? These are her eyes. What color are your eyes? My eyes are brown. And my eyes?",
+    "key_points": [
+      " Your hair is black",
+      " Thank you"
+    ]
+  },
+  {
+    "scene": 16,
+    "start": 157.0,
+    "end": 170.0,
+    "summary": " Your eyes are blue. Thank you. What's this? This is her nose. Touch your nose. Thank you. What's this? This is mouth.",
+    "key_points": [
+      " Your eyes are blue",
+      " Thank you"
+    ]
+  },
+  {
+    "scene": 17,
+    "start": 170.0,
+    "end": 186.0,
+    "summary": " What is this? This is arm. What are those? These are her hands. Show me your hands. Thank you. What's this? These are her legs.",
+    "key_points": [
+      " What is this? This is arm",
+      " What are those? These are her hands"
+    ]
+  },
+  {
+    "scene": 18,
+    "start": 186.0,
+    "end": 206.0,
+    "summary": " And what are those? These are her feet. Thank you. And look at this. What's that? Chicken. And? And dog.",
+    "key_points": [
+      " And what are those? These are her feet",
+      " Thank you"
+    ]
+  },
+  {
+    "scene": 19,
+    "start": 206.0,
+    "end": 232.0,
+    "summary": " A mouse. A sheep. A cat. A cow. A chicken. A monkey.",
+    "key_points": [
+      " A mouse",
+      " A sheep"
+    ]
+  },
+  {
+    "scene": 20,
+    "start": 232.0,
+    "end": 261.0,
+    "summary": " A monkey's horse and spig. Thank you. And what is this? Elephant. And lion. And a tiger. Thank you. And stand up. And point to the television.",
+    "key_points": [
+      " A monkey's horse and spig",
+      " Thank you"
+    ]
+  },
+  {
+    "scene": 21,
+    "start": 261.0,
+    "end": 280.0,
+    "summary": " Thank you. Point to the window. Point to the table. Touch the table. Point to the door. Okay. Thank you. Finished. Bye-bye. Bye-bye.",
+    "key_points": [
+      " Thank you",
+      " Point to the window"
+    ]
+  }
+]
